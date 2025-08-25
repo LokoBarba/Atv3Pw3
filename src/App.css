@@ -7,11 +7,14 @@
 .lista {
   list-style: none;
   padding: 0;
-  background-color: #0d4883;
+  background-image: url('../src/assets/video.webp');
+  background-size: 100% 100%; /* Faz a imagem cobrir todo o fundo */
+  background-position: center; /* Centraliza a imagem */
+  background-repeat: no-repeat; /* Evita repetição da imagem */
 }
 
 .item {
-  background: #ffc1e5;
+  background: (0, 0, 0, 0.5);
   margin: 10px auto;
   padding: 15px;
   max-width: 400px;
@@ -21,6 +24,7 @@
 }
 
 .item h3 {
+  background-color: black;
   margin: 0 0 8px;
-  color: #2c3e50;
+  color: #ebfcf9;
 }

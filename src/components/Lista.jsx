@@ -3,7 +3,7 @@ import Item from './Item';
 function Lista() {
   return (
     <div>
-      <h2>📽️ Minha Seleção <br/>(Não em ordem e também não são todos, foram os que consegui lembrar)</h2>
+      <h2>Minha Seleção <br/>(Não em ordem e também não são todos, foram os que consegui lembrar)</h2>
       <ul className="lista">
         <Item titulo="O Poderoso Chefão" diretor="Francis Ford Coppola" ano={1972} genero="Crime / Drama" />
         <Item titulo="Um Sonho de Liberdade" diretor="Frank Darabont" ano={1994} genero="Drama" />
